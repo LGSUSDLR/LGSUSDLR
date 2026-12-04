@@ -20,10 +20,6 @@
 <!-- ═══════════════════════  SOBRE MÍ  ═══════════════════════ -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" /> Sobre mí
 
-<table>
-<tr>
-<td width="58%" valign="top">
-
 ```ts
 const jesus = {
   ubicacion:   "Torreón, Coahuila 🇲🇽",
@@ -40,9 +36,6 @@ const jesus = {
 };
 ```
 
-</td>
-<td width="42%" valign="top">
-
 🎓 &nbsp;Estudiante de **Ingeniería en Desarrollo de Software** en la **UTT**
 
 🏗️ &nbsp;Construyo **sistemas completos**, de la base de datos a la interfaz
@@ -52,10 +45,6 @@ const jesus = {
 🤝 &nbsp;Siempre listo para **colaborar** y **optimizar procesos**
 
 ⚡ &nbsp;Dato curioso: también me muevo en **Swift** 🍎
-
-</td>
-</tr>
-</table>
 
 <!-- ═══════════════════════  TECNOLOGÍAS  ═══════════════════════ -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" /> Mi stack
@@ -134,12 +123,15 @@ Arquitectura para un **Sistema Inteligente de Gestión Agrícola Integral**.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=LGSUSDLR&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=8B5CF6&icon_color=3776AB&text_color=E2E8F0&rank_icon=github&include_all_commits=true&locale=es" alt="GitHub Stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LGSUSDLR&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=8B5CF6&text_color=E2E8F0&locale=es&langs_count=8" alt="Top Langs" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LGSUSDLR&theme=tokyonight" alt="Perfil" width="100%" />
 
-<img src="https://streak-stats.demolab.com?user=LGSUSDLR&theme=tokyonight&hide_border=true&background=0F172A&ring=8B5CF6&fire=F85D7F&currStreakLabel=8B5CF6&locale=es" alt="GitHub Streak" width="80%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LGSUSDLR&theme=tokyonight" alt="Repos por lenguaje" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LGSUSDLR&theme=tokyonight" alt="Commits por lenguaje" width="49%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LGSUSDLR&bg_color=0F172A&color=8B5CF6&line=3776AB&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true&custom_title=Mi%20actividad%20en%20GitHub" alt="Activity Graph" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LGSUSDLR&theme=tokyonight" alt="Estadísticas" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LGSUSDLR&theme=tokyonight" alt="Horario productivo" width="49%" />
+
+<img src="https://streak-stats.demolab.com?user=LGSUSDLR&theme=tokyonight&hide_border=true&background=0F172A&ring=8B5CF6&fire=F85D7F&currStreakLabel=8B5CF6&locale=es" alt="GitHub Streak" width="100%" />
 
 </div>
 
